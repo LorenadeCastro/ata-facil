@@ -10,7 +10,7 @@ O microfone só funciona em endereço https, então abrir o arquivo direto no ce
 3. Em **Settings > Pages**, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`.
 4. Aguarde alguns minutos. O endereço será `https://SEU-USUARIO.github.io/ata-facil/`.
 
-## 2. No celular da sua mãe (uma vez)
+## 2. No celular (uma vez)
 1. Abra o endereço no Chrome (Android) ou Safari (iPhone).
 2. Menu do navegador > **Adicionar à tela inicial**.
 3. Abra pelo ícone, toque em **Ajustes** e cole a chave criada em https://aistudio.google.com/apikey
